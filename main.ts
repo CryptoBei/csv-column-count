@@ -12,8 +12,8 @@ const path = require("path");
 // raw buffer is exact for any valid UTF-8 input.
 function main() {
   const inputDir = process.env.MAKEFUN_INPUT_DIR || "/input";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const names = fs.readdirSync(inputDir);
+  const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+  const names = fs.readdirSync(inputDir);
   let name = null;
   for (const n of names) {
     if (n.endsWith(".in")) { name = n; break; }
